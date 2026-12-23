@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit Maketo with a link to https://maketo.com/bitcoin/holding"
+type: dataset
+title: "Bitcoin On-Chain Statistics, Daily History (Maketo)"
+authors:
+  - name: "Maketo"
+    website: "https://maketo.com"
+url: "https://maketo.com/bitcoin/holding"
+repository-code: "https://github.com/Maketocom/bitcoin-onchain-statistics"
+license: CC-BY-4.0
+version: "2026-11-30"
+date-released: "2026-11-30"
+abstract: "Daily Bitcoin blockchain counts since 2009: coins in existence, coins by age (HODL waves), coins by wallet size, active and new addresses, mining difficulty and hashrate. Counted on Maketo's own node."
+keywords:
+  - "bitcoin"
+  - "btc"
+  - "on-chain"
+  - "blockchain"
+  - "hodl waves"
+  - "hashrate"
+  - "active addresses"
+  - "supply"
